@@ -1,0 +1,19 @@
+node_modules
+.next
+out
+build
+dist
+*.tsbuildinfo
+
+# env
+.env
+.env.local
+.env.*.local
+
+# misc
+.DS_Store
+*.log
+.vscode
+.idea
+
+DEPLOY.md
